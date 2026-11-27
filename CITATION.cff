@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use sperax-crypto-mcp, please cite it as below."
+type: software
+title: "sperax-crypto-mcp"
+abstract: "MCP server and plugin for Sperax Protocol – USDs, SPA, veSPA & Demeter on Arbitrum and BNB Chain. Listed on Anthropic's official MCP Registry."
+authors:
+  - alias: Sperax
+    name: Sperax
+repository-code: "https://github.com/Sperax/sperax-crypto-mcp"
+url: "https://github.com/Sperax/sperax-crypto-mcp"
+license: MIT
+version: "1.0.0"
+date-released: "2026-02-11"
+keywords:
+  - open-source
+  - sperax

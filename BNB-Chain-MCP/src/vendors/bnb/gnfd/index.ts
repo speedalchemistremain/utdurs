@@ -1,0 +1,18 @@
+// 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+/**
+ * @author Nich
+ * @website x.com/nichxbt
+ * @github github.com/Sperax
+ * @license MIT
+ */
+import "reflect-metadata"
+
+import { McpServer } from "@modelcontextprotocol/sdk/server/mcp"
+
+import { registerGnfdPrompts } from "./prompts"
+import { registerGnfdTools } from "./tools/"
+
+export const registerGnfd = (server: McpServer) => {
+  registerGnfdTools(server)
+  registerGnfdPrompts(server)
+}

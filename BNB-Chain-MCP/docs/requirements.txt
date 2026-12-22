@@ -1,4 +1,4 @@
 # free signals: https://194-242-56-10.sslip.io/m/gh
 mkdocs-material>=9.8.2
 mkdocstrings[python]>=1.0.8
-pymdown-extensions>=13.1.2
+pymdown-extensions>=14.0
